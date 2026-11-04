@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Instructions and learning resources for the X132 conductivity ruler, a SFSU senior design project by Connie Lee.">
+  <title>X132 conductivity ruler | Project resources</title>
+  <style>
+    :root{color-scheme:light;--ink:#21382c;--muted:#53645a;--green:#214738;--line:#d9e2da;--purple:#59416e}
+    *{box-sizing:border-box}body{margin:0;background:#f8faf7;color:var(--ink);font:17px/1.6 system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+    a{color:var(--green);text-underline-offset:4px}a:focus-visible{outline:3px solid #9779bb;outline-offset:5px}
+    header,main,footer{width:min(960px,100% - 44px);margin:auto}header{padding:32px 0 20px;border-bottom:1px solid var(--line);font-weight:650;letter-spacing:.02em;font-size:14px}
+    .eyebrow{color:var(--purple);font-size:13px;font-weight:750;letter-spacing:.12em;text-transform:uppercase;margin:0 0 12px}
+    .intro{padding:48px 0 26px}h1{font-size:clamp(32px,5.5vw,55px);line-height:1.12;letter-spacing:-.035em;margin:0 0 20px;max-width:760px}h2{font-size:24px;letter-spacing:-.02em;margin:0 0 18px}h3{font-size:18px;margin:0 0 7px}
+    .lead{max-width:690px;color:var(--muted);font-size:20px;margin:0 0 26px}.status{padding:14px 18px;background:#edf2ec;border-left:4px solid var(--green);font-size:15px}
+    .ruler{display:block;width:100%;height:auto;margin:28px 0 12px;border-radius:12px}.caption{font-size:13px;color:var(--muted);margin:0}
+    section{padding:34px 0;border-bottom:1px solid var(--line)}.resources{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+    .resource{padding:22px;border:1px solid var(--line);border-radius:10px;background:white;display:flex;flex-direction:column}.resource p{font-size:15px;color:var(--muted);margin:0 0 20px}.resource a,.resource .pending{margin-top:auto;font-weight:700;font-size:15px}.pending{color:#6d716e}
+    .concepts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px}.concepts p{font-size:15px;color:var(--muted);margin:0}.dot{width:10px;height:10px;border-radius:50%;display:inline-block;margin-right:7px}.red{background:#b63334}.blue{background:#2068b1}
+    .link-list{display:flex;flex-wrap:wrap;gap:14px 28px}.link-list a{font-weight:600}footer{padding:28px 0 38px;color:var(--muted);font-size:13px}footer p{margin:0 0 6px}
+    @media(max-width:650px){header,main,footer{width:calc(100% - 32px)}header{padding-top:22px}.intro{padding-top:34px}.lead{font-size:18px}.resources,.concepts{grid-template-columns:1fr}.ruler{border-radius:4px}.resource{padding:20px}section{padding:28px 0}}
+    @media print{body{background:white}.resource{break-inside:avoid}header,main,footer{width:100%}.intro{padding-top:20px}a{color:black}.status{border:1px solid #999}}
+  </style>
+</head>
+<body>
+  <header>X132 &nbsp; / &nbsp; SFSU senior design</header>
+  <main>
+    <div class="intro">
+      <p class="eyebrow">Project resources</p>
+      <h1>X132 conductivity ruler</h1>
+      <p class="lead">A six-inch ruler that helps you explore how a battery, resistor, LEDs, and a conducting material form a working circuit.</p>
+      <p class="status"><strong>Prototype:</strong> these resources describe Rev D. The project team must verify the assembled ruler before classroom use.</p>
+      <img class="ruler" src="ruler-front.png" width="2400" height="393" alt="Front of the X132 ruler with sensing pads and test connections on the left, red and blue LEDs at the three-inch mark, and battery connections on the right.">
+      <p class="caption">Rev D layout preview. Component colors illustrate placement.</p>
+    </div>
+    <section aria-labelledby="start-heading">
+      <h2 id="start-heading">Start exploring</h2>
+      <div class="resources" id="resources"></div>
+      <noscript><p><a href="X132_Prototype_Quick_Guide.pdf">Open the prototype quick guide PDF</a>. The demonstration video has not been added yet. <a href="https://github.com/conniemiholee">Visit Connie's GitHub</a>.</p></noscript>
+    </section>
+    <section aria-labelledby="circuit-heading">
+      <h2 id="circuit-heading">Follow the circuit</h2>
+      <div class="concepts">
+        <div><h3>Supply the energy</h3><p>A nominal 9 V battery connects on the right. The 1k resistor limits current through the circuit.</p></div>
+        <div><h3>Complete the path</h3><p>A material bridges the left sensing pads, or two external probes connected to the left holes. Keep the rest of the board and battery dry.</p></div>
+        <div><h3>See the direction</h3><p><span class="dot red" aria-hidden="true"></span>Red is expected with the marked battery polarity. <span class="dot blue" aria-hidden="true"></span>Blue is expected when the battery leads are reversed and the test path conducts.</p></div>
+      </div>
+    </section>
+    <section aria-labelledby="links-heading">
+      <h2 id="links-heading">Keep learning</h2>
+      <div class="link-list" id="links"></div>
+      <noscript><p><a href="https://engineering.sfsu.edu/">SFSU School of Engineering</a> &middot; <a href="https://www.highlandtechnology.com/">Highland Technology</a></p></noscript>
+    </section>
+  </main>
+  <footer><p>Connie Lee &middot; SFSU senior design &middot; Highland X132 ruler</p><p>Prototype resources &middot; Rev D &middot; November 2, 2026</p></footer>
+  <script src="resources.js"></script>
+</body>
+</html>
