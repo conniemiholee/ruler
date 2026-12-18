@@ -10,7 +10,7 @@ const resources = [
   },
   {
     title: "Demonstration video",
-    description: "See the setup and the expected red/blue LED behavior.",
+    description: "See the setup and how flipping the 9 V battery selects red or blue when the test path conducts.",
     url: null, // Replace null with your quoted YouTube URL when the video is ready.
     label: "Watch the demonstration",
     pending: "Video coming soon"
@@ -18,7 +18,7 @@ const resources = [
   {
     title: "Project on GitHub",
     description: "Visit Connie's GitHub for project updates and related work.",
-    url: "https://github.com/conniemiholee",
+    url: "https://github.com/conniemiholee/ruler",
     label: "Visit GitHub"
   }
 ];

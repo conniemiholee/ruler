@@ -13,7 +13,7 @@
     .eyebrow{color:var(--purple);font-size:13px;font-weight:750;letter-spacing:.12em;text-transform:uppercase;margin:0 0 12px}
     .intro{padding:48px 0 26px}h1{font-size:clamp(32px,5.5vw,55px);line-height:1.12;letter-spacing:-.035em;margin:0 0 20px;max-width:760px}h2{font-size:24px;letter-spacing:-.02em;margin:0 0 18px}h3{font-size:18px;margin:0 0 7px}
     .lead{max-width:690px;color:var(--muted);font-size:20px;margin:0 0 26px}.status{padding:14px 18px;background:#edf2ec;border-left:4px solid var(--green);font-size:15px}
-    .ruler{display:block;width:100%;height:auto;margin:28px 0 12px;border-radius:12px}.caption{font-size:13px;color:var(--muted);margin:0}
+    .ruler-views{display:grid;grid-template-columns:1fr;gap:18px;margin:28px 0 12px}.ruler-views figure{margin:0}.ruler{display:block;width:100%;height:auto;border-radius:12px}.caption{font-size:13px;color:var(--muted);margin:7px 0 0}
     section{padding:34px 0;border-bottom:1px solid var(--line)}.resources{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
     .resource{padding:22px;border:1px solid var(--line);border-radius:10px;background:white;display:flex;flex-direction:column}.resource p{font-size:15px;color:var(--muted);margin:0 0 20px}.resource a,.resource .pending{margin-top:auto;font-weight:700;font-size:15px}.pending{color:#6d716e}
     .concepts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px}.concepts p{font-size:15px;color:var(--muted);margin:0}.dot{width:10px;height:10px;border-radius:50%;display:inline-block;margin-right:7px}.red{background:#b63334}.blue{background:#2068b1}
@@ -28,10 +28,13 @@
     <div class="intro">
       <p class="eyebrow">Project resources</p>
       <h1>X132 conductivity ruler</h1>
-      <p class="lead">A six-inch ruler that helps you explore how a battery, resistor, LEDs, and a conducting material form a working circuit.</p>
-      <p class="status"><strong>Prototype:</strong> these resources describe Rev D. The project team must verify the assembled ruler before classroom use.</p>
-      <img class="ruler" src="ruler-front.png" width="2400" height="393" alt="Front of the X132 ruler with sensing pads and test connections on the left, red and blue LEDs at the three-inch mark, and battery connections on the right.">
-      <p class="caption">Rev D layout preview. Component colors illustrate placement.</p>
+      <p class="lead">A six-inch ruler that helps you explore conductivity and current direction with a 9 V battery, a resistor, and red and blue LEDs.</p>
+      <p class="status"><strong>Prototype:</strong> Battery-flip concept under review: turning the 9 V battery 180 degrees swaps its terminals across the pads. Physical contact and classroom use still need verification.</p>
+      <div class="ruler-views" aria-label="Front and back views of the ruler prototype">
+        <figure><img class="ruler" src="ruler-front.png" width="1600" height="325" alt="Front of the X132 ruler showing the DIP HERE sensing electrodes, red and blue LEDs, ruler graduations, and square 9 V battery contacts with centered bump resistors."><figcaption class="caption">Front: the two square battery contacts include centered resistors that help retain the 9 V battery.</figcaption></figure>
+        <figure><img class="ruler" src="ruler-back.png" width="1603" height="313" alt="Back of the X132 ruler showing the QR code, resource links, and Highland Technology logo."><figcaption class="caption">Back: QR code and project resources.</figcaption></figure>
+      </div>
+      <p class="caption">The six-inch measuring span stays unchanged; the battery area extends beyond it.</p>
     </div>
     <section aria-labelledby="start-heading">
       <h2 id="start-heading">Start exploring</h2>
@@ -41,9 +44,9 @@
     <section aria-labelledby="circuit-heading">
       <h2 id="circuit-heading">Follow the circuit</h2>
       <div class="concepts">
-        <div><h3>Supply the energy</h3><p>A nominal 9 V battery connects on the right. The 1k resistor limits current through the circuit.</p></div>
+        <div><h3>Supply the energy</h3><p>A 9 V battery presses against 6.4 mm square copper pads beyond the six-inch scale. Turning it 180 degrees so its terminals exchange pads reverses polarity; R1 (1 kΩ) limits current.</p></div>
         <div><h3>Complete the path</h3><p>A material bridges the left sensing pads, or two external probes connected to the left holes. Keep the rest of the board and battery dry.</p></div>
-        <div><h3>See the direction</h3><p><span class="dot red" aria-hidden="true"></span>Red is expected with the marked battery polarity. <span class="dot blue" aria-hidden="true"></span>Blue is expected when the battery leads are reversed and the test path conducts.</p></div>
+        <div><h3>See the direction</h3><p><span class="dot red" aria-hidden="true"></span>Red D1 is expected with + on the upper battery pad and − on the lower pad. <span class="dot blue" aria-hidden="true"></span>Blue D2 is expected after turning the battery so its terminals exchange pads, if the test path conducts.</p></div>
       </div>
     </section>
     <section aria-labelledby="links-heading">
@@ -52,7 +55,7 @@
       <noscript><p><a href="https://engineering.sfsu.edu/">SFSU School of Engineering</a> &middot; <a href="https://www.highlandtechnology.com/">Highland Technology</a></p></noscript>
     </section>
   </main>
-  <footer><p>Connie Lee &middot; SFSU senior design &middot; Highland X132 ruler</p><p>Prototype resources &middot; Rev D &middot; November 4, 2026</p></footer>
+  <footer><p>Connie Lee &middot; SFSU senior design &middot; Highland X132 ruler</p><p>Prototype resources &middot; Rev E baseline with battery-flip concept under review &middot; November 13, 2026</p></footer>
   <script src="resources.js"></script>
 </body>
 </html>
